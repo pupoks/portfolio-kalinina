@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калинина Кристина | Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ШАПКА И НАВИГАЦИЯ -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#hero" class="logo">К.К.</a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#about" class="nav__link">Обо мне</a></li>
+                    <li><a href="#skills" class="nav__link">Стек</a></li>
+                    <li><a href="#portfolio" class="nav__link">Портфолио</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ПЕРВЫЙ ЭКРАН -->
+        <section class="hero" id="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="hero__badge">ИСиП-23-9-1  Программист</span>
+                    <h1 class="hero__title">Калинина<br>Кристина</h1>
+                    <p class="hero__subtitle">Студентка, увлеченная созданием удобных цифровых решений. Учусь превращать строки кода в работающие и эстетичные интерфейсы.</p>
+                    <p class="hero__future"><strong>В будущем:</strong> Уверенный Frontend-разработчик, создающий интуитивные веб-продукты.</p>
+                    <p class="hero__slogan">«Код с душой, интерфейс с смыслом»</p>
+                    <a href="#portfolio" class="btn btn--primary">Мои проекты</a>
+                </div>
+                <div class="hero__visual">
+                    <div class="code-window">
+                        <div class="code-window__header">
+                            <span class="dot dot--red"></span>
+                            <span class="dot dot--yellow"></span>
+                            <span class="dot dot--green"></span>
+                        </div>
+                        <pre class="code-window__body"><code><span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">"Кристина"</span>,
+  role: <span class="code-string">"Frontend"</span>,
+  passion: <span class="code-string">"UI/UX & JS"</span>,
+  coffee: <span class="code-number">Infinity</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О СЕБЕ -->
+        <section class="section about" id="about">
+            <div class="container">
+                <h2 class="section__title">Обо мне и учебе</h2>
+                <div class="about__grid">
+                    <article class="card">
+                        <h3>Что давалось легче всего</h3>
+                        <p>HTML5/CSS3 верстка, основы JavaScript, проектирование баз данных. Мне нравится видеть мгновенный результат своей работы в браузере и понимать, как данные связаны между собой.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Что вызывает наибольший интерес</h3>
+                        <p>UI/UX дизайн и микроанимации, адаптивная верстка, оптимизация скорости загрузки. Мне важно, чтобы сайт был не только рабочим, но и приносил эстетическое удовольствие пользователю.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- СТЕК ТЕХНОЛОГИЙ -->
+        <section class="section skills" id="skills">
+            <div class="container">
+                <h2 class="section__title">Стек технологий</h2>
+                <div class="skills__grid">
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item" data-level="high">HTML5 / CSS3 <span class="skill-level">Уверенно</span></li>
+                            <li class="skill-item" data-level="mid">JavaScript (ES6+) <span class="skill-level">Делаю лабы</span></li>
+                            <li class="skill-item" data-level="mid">Адаптивная верстка <span class="skill-level">Уверенно</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Backend & БД</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item" data-level="low">Python / PHP <span class="skill-level">Знаю теорию</span></li>
+                            <li class="skill-item" data-level="mid">MySQL / PostgreSQL <span class="skill-level">Базовые запросы</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Инструменты</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item" data-level="high">Git / GitHub <span class="skill-level">Уверенно</span></li>
+                            <li class="skill-item" data-level="high">Figma <span class="skill-level">Уверенно</span></li>
+                            <li class="skill-item" data-level="mid">VS Code <span class="skill-level">Уверенно</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПОРТФОЛИО -->
+        <section class="section portfolio" id="portfolio">
+            <div class="container">
+                <h2 class="section__title">Мини-портфолио</h2>
+                <div class="portfolio__grid">
+                    <article class="project-card">
+                        <div class="project-card__img">
+                            <!-- Замени src на путь к своему скриншоту, например img/project1.jpg -->
+                            <img src="image/project.png"  alt="Превью проекта Интернет-магазин">
+                        </div>
+                        <div class="project-card__body">
+                            <h3>Учебный проект: «приют для животных»</h3>
+                            <p class="project-card__task"><strong>Задача:</strong> Сверстать каталог товаров и реализовать корзину с подсчетом суммы.</p>
+                            <p class="project-card__stack"><strong>Стек:</strong> HTML, CSS (Flexbox/Grid), JavaScript (DOM).</p>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card">
+                        <div class="project-card__img">
+                            <img src="https://placehold.co/600x400/10b981/ffffff?text=Idea+Preview" alt="Идея проекта Тректер привычек">
+                        </div>
+                        <div class="project-card__body">
+                            <h3>Идея на практику: «Трекер привычек»</h3>
+                            <p class="project-card__task"><strong>Задача:</strong> Создать приложение для отслеживания ежедневных привычек с графиком прогресса.</p>
+                            <p class="project-card__stack"><strong>Планируемый стек:</strong> JS, LocalStorage, Chart.js.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ И ЦЕЛИ -->
+        <section class="section contacts" id="contacts">
+            <div class="container">
+                <h2 class="section__title">Контакты и цели</h2>
+                <div class="contacts__grid">
+                    <div class="contacts__info">
+                        <h3>Связаться со мной</h3>
+                        <ul class="contact-list">
+                            <li>
+                                <strong>Git:</strong> 
+                                <a href="https://github.com/pupoks" target="_blank">github.com/kristina-kalinina</a>
+                            </li>
+                            <li>
+                                <strong>Телефон (MAX):</strong> 
+                                <a href="tel:+79962124577">+7 (996) 212-45-77</a>
+                                
+                            </li>
+                        </ul>
+                        
+                        <div class="goal-block">
+                            <h3>Чему хочу научиться за время практики</h3>
+                            <p>Углубить знания JavaScript, научиться полноценно работать с REST API, улучшить навыки написания чистого CSS и разобраться с деплоем проектов на хостинг.</p>
+                        </div>
+                    </div>
+
+                    <div class="contacts__form">
+                        <h3>Написать мне</h3>
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name">Имя</label>
+                                <input type="text" id="name" name="name" placeholder="Как вас зовут?" required>
+                                <span class="error-msg">Пожалуйста, введите имя</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                                <span class="error-msg">Введите корректный email</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Сообщение</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Ваше сообщение..." required></textarea>
+                                <span class="error-msg">Сообщение не может быть пустым</span>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full">Отправить</button>
+                            <div class="success-message" id="successMsg">
+                                ✅ Сообщение успешно отправлено!
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Калинина Кристина | ИСиП-23-9-1 | Учебная практика УП.09.01</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
